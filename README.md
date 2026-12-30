@@ -1,3 +1,12 @@
+> **已迁移并归档（Moved & Archived）**
+>
+> 本仓库已合并至统一总仓 [**realYanming/yanming-skills**](https://github.com/realYanming/yanming-skills)，并设为只读归档。后续更新、脚本升级与多端适配均在新总仓持续维护。
+>
+> - 新目录直达：[skills/yanming-hot-pick](https://github.com/realYanming/yanming-skills/tree/main/skills/yanming-hot-pick)
+> - 一键安装：`npx skills add realYanming/yanming-skills`
+
+---
+
 # Yanming Hot Pick
 
 面向「产品设计 + AI / Vibe Coding」自媒体的 **热点选题筛选与成片分流 Skill**。
